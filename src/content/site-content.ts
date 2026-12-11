@@ -38,8 +38,16 @@ export const heroContent = {
 
 export const sectionItems: SectionItem[] = [
   {
-    id: "news",
+    id: "button-islands",
     index: "01",
+    title: "纽扣群岛",
+    description: "一座由纽扣串起的小岛。",
+    category: "娱乐",
+    links: [{ label: "iOS", href: "https://apps.apple.com/cn/app/%E7%BA%BD%E6%89%A3%E7%BE%A4%E5%B2%9B/id6749531309" }],
+  },
+  {
+    id: "news",
+    index: "02",
     title: "Woody News",
     description: "每天的新闻，一页读完。",
     category: "新闻",
@@ -47,7 +55,7 @@ export const sectionItems: SectionItem[] = [
   },
   {
     id: "trader",
-    index: "02",
+    index: "03",
     title: "卧龙AI量化交易台",
     description: "A 股与港股的量化研究与看板。",
     category: "股票",
@@ -55,7 +63,7 @@ export const sectionItems: SectionItem[] = [
   },
   {
     id: "puzzle",
-    index: "03",
+    index: "04",
     title: "Puzzle · 拼图故事",
     description: "把故事拆成一块块拼图。",
     category: "拼图",
@@ -63,7 +71,7 @@ export const sectionItems: SectionItem[] = [
   },
   {
     id: "baby-naming",
-    index: "04",
+    index: "05",
     title: "诗名 · Baby naming",
     description: "为新生儿找一个好名字。",
     category: "工具",
@@ -71,7 +79,7 @@ export const sectionItems: SectionItem[] = [
   },
   {
     id: "linguaflow",
-    index: "05",
+    index: "06",
     title: "LinguaFlow",
     description: "开源的语言学习小工具。",
     category: "工具",
@@ -79,7 +87,7 @@ export const sectionItems: SectionItem[] = [
   },
   {
     id: "bathroom-singer",
-    index: "06",
+    index: "07",
     title: "Bathroom Singer",
     description: "用声音唱完一首歌。",
     category: "娱乐",
@@ -87,7 +95,7 @@ export const sectionItems: SectionItem[] = [
   },
   {
     id: "diet",
-    index: "07",
+    index: "08",
     title: "饮食红绿灯",
     description: "一眼判断这口能不能吃。",
     category: "健康",
@@ -95,7 +103,7 @@ export const sectionItems: SectionItem[] = [
   },
   {
     id: "guitar-tuner",
-    index: "08",
+    index: "09",
     title: "吉他调音器",
     description: "打开网页，把琴调准。",
     category: "音乐",
@@ -103,7 +111,7 @@ export const sectionItems: SectionItem[] = [
   },
   {
     id: "frames",
-    index: "09",
+    index: "10",
     title: "Woody's Frames - Woody的取景框",
     description: "我按下快门的那些瞬间。",
     category: "摄影",
@@ -111,7 +119,7 @@ export const sectionItems: SectionItem[] = [
   },
   {
     id: "in-tune",
-    index: "10",
+    index: "11",
     title: "In-Tune - 音准训练",
     description: "听一听，唱得更准一点。",
     category: "音乐",
@@ -119,7 +127,7 @@ export const sectionItems: SectionItem[] = [
   },
   {
     id: "haze-escape",
-    index: "11",
+    index: "12",
     title: "逃离雾霾",
     description: "成都雾霾与云层的实时地图。",
     category: "环境",
@@ -127,7 +135,7 @@ export const sectionItems: SectionItem[] = [
   },
   {
     id: "baby-plan",
-    index: "12",
+    index: "13",
     title: "宝贝计划",
     description: "为迎接新生命做的准备。",
     category: "育儿",
@@ -135,7 +143,7 @@ export const sectionItems: SectionItem[] = [
   },
   {
     id: "reverse-snake",
-    index: "13",
+    index: "14",
     title: "反转贪吃蛇",
     description: "倒着玩的贪吃蛇。",
     category: "娱乐",
@@ -143,7 +151,7 @@ export const sectionItems: SectionItem[] = [
   },
   {
     id: "cat-mouse",
-    index: "14",
+    index: "15",
     title: "猫抓鼠",
     description: "猫与鼠的一场追逐。",
     category: "娱乐",
@@ -151,19 +159,11 @@ export const sectionItems: SectionItem[] = [
   },
   {
     id: "wing-world",
-    index: "15",
+    index: "16",
     title: "飞羽世界",
     description: "鸟类图鉴，慢慢翻阅。",
     category: "阅读",
     links: [{ label: "Live", href: "https://wing.woodyyan.com/" }],
-  },
-  {
-    id: "button-islands",
-    index: "16",
-    title: "纽扣群岛",
-    description: "一座由纽扣串起的小岛。",
-    category: "娱乐",
-    links: [{ label: "iOS" }],
   },
   {
     id: "new-songs",

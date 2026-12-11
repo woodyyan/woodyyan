@@ -51,6 +51,24 @@ const categoryShapes = {
       <ellipse cx="17" cy="16" rx="3" ry="2.5" />
     </>
   ),
+  环境: (
+    <path d="M4 7h12a2.5 2.5 0 1 0-2.5-2.5M3 12h15a2.5 2.5 0 1 1-2.5 2.5M4 17h9a2.5 2.5 0 1 1 2.5 2.5" />
+  ),
+  育儿: (
+    <>
+      <circle cx="12" cy="13" r="7" />
+      <path d="M12 6V4m0 0-2 1m2-1 2 1" />
+      <circle cx="9.5" cy="12" r="1" fill="currentColor" stroke="none" />
+      <circle cx="14.5" cy="12" r="1" fill="currentColor" stroke="none" />
+      <path d="M10 16a2.5 2.5 0 0 0 4 0" />
+    </>
+  ),
+  阅读: (
+    <>
+      <path d="M12 6c-2.5-1.5-5-2-8-2v13c3 0 5.5.5 8 2 2.5-1.5 5-2 8-2V4c-3 0-5.5.5-8 2Z" />
+      <path d="M12 6v13" />
+    </>
+  ),
 } satisfies Record<SectionCategory, ReactNode>;
 
 export function CategoryIcon({ category }: { category: SectionCategory }) {

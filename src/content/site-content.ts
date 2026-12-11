@@ -1,6 +1,17 @@
 export type SectionStatus = "live" | "soon";
 
-export type SectionCategory = "新闻" | "股票" | "拼图" | "工具" | "娱乐" | "健康" | "摄影" | "音乐";
+export type SectionCategory =
+  | "新闻"
+  | "股票"
+  | "拼图"
+  | "工具"
+  | "娱乐"
+  | "健康"
+  | "摄影"
+  | "音乐"
+  | "环境"
+  | "育儿"
+  | "阅读";
 
 export type SectionItem = {
   id: string;
@@ -103,8 +114,48 @@ export const sectionItems: SectionItem[] = [
     status: "live",
   },
   {
-    id: "new-songs",
+    id: "haze-escape",
     index: "11",
+    title: "逃离雾霾",
+    category: "环境",
+    href: "https://haze-escape.woodyyan.com/",
+    status: "live",
+  },
+  {
+    id: "baby-plan",
+    index: "12",
+    title: "宝贝计划",
+    category: "育儿",
+    href: "https://baby.woodyyan.com/",
+    status: "live",
+  },
+  {
+    id: "reverse-snake",
+    index: "13",
+    title: "反转贪吃蛇",
+    category: "娱乐",
+    href: "https://snake.woodyyan.com/",
+    status: "live",
+  },
+  {
+    id: "cat-mouse",
+    index: "14",
+    title: "猫抓鼠",
+    category: "娱乐",
+    href: "https://cat-mouse-game.woodyyan.com/",
+    status: "live",
+  },
+  {
+    id: "wing-world",
+    index: "15",
+    title: "飞羽世界",
+    category: "阅读",
+    href: "https://wing.woodyyan.com/",
+    status: "live",
+  },
+  {
+    id: "new-songs",
+    index: "16",
     title: "Song Drafts",
     category: "音乐",
     status: "soon",
